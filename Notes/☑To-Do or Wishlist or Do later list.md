@@ -86,3 +86,5 @@ updated: 16-10-2026
 + see as well - [Scheduling - Greedy - DP - Heap cluster](Extras/Scheduling%20-%20Greedy%20-%20DP%20-%20Heap%20cluster.md)
 + for trees
 	+ 863, 110,662,199,222
+	+ construct binary tgree from in order and preorder
+	+ convert binary tree to doubly linked list
