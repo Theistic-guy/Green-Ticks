@@ -88,3 +88,5 @@ updated: 16-10-2026
 	+ 863, 110,662,199,222
 	+ construct binary tgree from in order and preorder
 	+ convert binary tree to doubly linked list
+	+ see obsidian vault notes we have to put notes for that
+		+ for example - binary lifting, normal LCA

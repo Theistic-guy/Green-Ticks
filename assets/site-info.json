@@ -3,6 +3,8 @@
   "bisky": "https://bsky.app/profile/aryamanverma.bsky.social",
   "github": "https://github.com/Theistic-guy",
   "homepage_content_bordered": true,
+  "display_recently_uploaded": true,
+  "display_notes_extras": true,
   "platforms": {
     "GFG": "geeksforgeeks.org",
     "Leetcode": "leetcode.com",

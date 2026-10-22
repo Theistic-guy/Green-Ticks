@@ -14,11 +14,11 @@ related: [dfs, bfs, queue, monotonic-stack, backtracking, dp, greedy, trie, segm
 ## The one mental model
 Almost every tree problem is a recursion problem, and the real decision is **what flows down and what flows up**.
 
-| Direction | Use when | Order | Example |
-|---|---|---|---|
-| **Down** (parameters) | Node needs context from ancestors: bounds, running sum, depth | Preorder | Validate BST, Path Sum |
-| **Up** (return value) | Node needs answers from its subtrees: height, validity, best path | Postorder | Diameter, Balanced |
-| **Level by level** | Answer depends on depth or same-depth neighbors | BFS | Right Side View |
+| Direction             | Use when                                                          | Order     | Example                |
+| --------------------- | ----------------------------------------------------------------- | --------- | ---------------------- |
+| **Down** (parameters) | Node needs context from ancestors: bounds, running sum, depth     | Preorder  | Validate BST, Path Sum |
+| **Up** (return value) | Node needs answers from its subtrees: height, validity, best path | Postorder | Diameter, Balanced     |
+| **Level by level**    | Answer depends on depth or same-depth neighbors                   | BFS       | Right Side View        |
 
 Before coding, state the contract: *"my function returns X for the subtree rooted here."* If you can't say X, don't code yet. Most wrong tree solutions are a muddy contract.
 
