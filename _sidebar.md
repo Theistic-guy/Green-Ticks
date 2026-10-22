@@ -234,6 +234,7 @@
     - [Rabin Karp algo](/Notes/Extras/Rabin%20Karp%20algo.md)
     - [Scheduling - Greedy - DP - Heap cluster](/Notes/Extras/Scheduling%20-%20Greedy%20-%20DP%20-%20Heap%20cluster.md)
     - [Sorted Containers in Python](/Notes/Extras/Sorted%20Containers%20in%20Python.md)
+    - [Trees patterns and variations](/Notes/Extras/Trees%20patterns%20and%20variations.md)
     - [Trie based patterns](/Notes/Extras/Trie%20based%20patterns.md)
     - [Useful Python functions](/Notes/Extras/Useful%20Python%20functions.md)
     - [Valley Peak approach](/Notes/Extras/Valley%20Peak%20approach.md)
