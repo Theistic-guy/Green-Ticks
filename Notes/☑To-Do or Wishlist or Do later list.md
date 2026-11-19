@@ -90,3 +90,7 @@ updated: 16-10-2026
 	+ convert binary tree to doubly linked list
 	+ see obsidian vault notes we have to put notes for that
 		+ for example - binary lifting, normal LCA
++ Neetcode 
+	+ sliding window
+		+ minimum window substring
+			+ [extra 1](Extras/extra%201.md) - remove it after proper note creation
