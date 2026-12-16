@@ -261,9 +261,10 @@ We don't independently choose partitions in both arrays.
 
 If the total number of elements that must be on the left is known, then:
 
-# $$  
-partition_B
 
+$$  
+partition_B
+=
 leftSize-partition_A  
 $$
 
