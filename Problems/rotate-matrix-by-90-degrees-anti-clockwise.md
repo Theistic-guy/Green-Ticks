@@ -98,7 +98,7 @@ Output:
 
 A 90° anti-clockwise rotation can be decomposed into **two simple matrix operations**:
 
-Rotate 90° Anti-Clockwise=Transpose+Reverse Every Column\text{Rotate 90° Anti-Clockwise} = \text{Transpose} + \text{Reverse Every Column}
+$\text{Rotate 90° Anti-Clockwise} = \text{Transpose} + \text{Reverse Every Column}$
 
 This is the exact counterpart of clockwise rotation:
 
@@ -314,11 +314,11 @@ Final:
 
 Overall:
 
-O(n2)O(n^2)
+$O(n^2)$
 
 **Auxiliary Space**
 
-O(1)O(1)
+$O(1)$
 
 **Output Space**
 
@@ -334,7 +334,7 @@ If in-place modification is **not required**, directly place every element into 
 
 For anti-clockwise rotation:
 
-(i,j)→(n−1−j, i)(i, j) \rightarrow (n-1-j,\ i)
+$(i, j) \rightarrow (n-1-j,i)$
 
 Example:
 
@@ -373,7 +373,7 @@ Position = (2,2)
 
 Using:
 
-(n−1−j, i)(n-1-j,\ i)
+(n−1−j, i)
 
 we get:
 
@@ -388,17 +388,17 @@ which is exactly where `9` appears after anti-clockwise rotation.
 
 **Time Complexity**
 
-O(n2)O(n^2)
+$O(n^2)$
 
 **Auxiliary Space**
 
 The new matrix stores every element:
 
-O(n2)O(n^2)
+$O(n^2)$
 
 **Output Space**
 
-O(n2)O(n^2)
+$O(n^2)$
 
 ---
 
