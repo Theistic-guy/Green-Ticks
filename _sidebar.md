@@ -240,6 +240,7 @@
     - [Valley Peak approach](/Notes/Extras/Valley%20Peak%20approach.md)
     - [Variants of Josephus problem](/Notes/Extras/Variants%20of%20Josephus%20problem.md)
     - [Why finding peak element using binary search works](/Notes/Extras/Why%20finding%20peak%20element%20using%20binary%20search%20works.md)
+    - [Extra 1](/Notes/Extras/extra%201.md)
     - [Linked lists variations and patterns](/Notes/Extras/linked%20lists%20variations%20and%20patterns.md)
     - [Stack patterns and variations (to do)](/Notes/Extras/stack%20patterns%20and%20variations%20(to%20do).md)
     - [String variations and patterns](/Notes/Extras/string%20variations%20and%20patterns.md)
